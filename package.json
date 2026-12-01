@@ -38,7 +38,7 @@
 		"@astrojs/sitemap": "^3.7.4",
 		"astro": "^7.0.9",
 		"astro-icon": "^1.2.0",
-		"autoprefixer": "^10.6.2",
+		"autoprefixer": "^10.7.1",
 		"less": "^4.9.1"
 	},
 	"devDependencies": {
