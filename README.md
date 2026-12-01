@@ -47,6 +47,8 @@ allows for repeated components, centralized data and greater room to scale as yo
 
 ### TL;DR - Quick Start
 
+> Requires Node.js 22.23.4 or newer — see [Prerequisites](#prerequisites).
+
 1. Create from template
 
 ```bash
@@ -183,6 +185,12 @@ Tours are independent and can be taken in any order. Each tour includes precise 
 <a name="prerequisites"></a>
 
 ## Prerequisites
+
+### Node.js
+
+This kit requires **Node.js 22.23.4 or newer** (the minimum for Astro 7.4). Check your version with `node -v`, and grab the latest LTS from [nodejs.org](https://nodejs.org/) if you need to update. Odd-numbered (non-LTS) Node releases aren't officially supported by Astro.
+
+### Knowledge
 
 Only the vanilla web technologies are _required_ before using this kit, with some familiarity with Astro and React-style Components and props also recommended, but not essential. A lot of the leg-work for the non-vanilla technologies has been done for you. If you would like to read up on some of these things, we recommend the following resources:
 
